@@ -1,0 +1,7 @@
+{
+  "name": "motion-matching",
+  "displayName": "Motion matching",
+  "version": "1.0.0",
+  "description": "A model walks, turns, runs and stops by taking, ten times a second, the moment of its animations that fits best.",
+  "dependencies": {}
+}

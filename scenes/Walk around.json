@@ -1,0 +1,2519 @@
+{
+ "version": 1,
+ "objects": [
+  {
+   "name": "Sun",
+   "position": [
+    0.0,
+    10.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    -0.3214,
+    0.3214,
+    0.117,
+    0.883
+   ],
+   "id": 1,
+   "kind": "Sun",
+   "color": [
+    1.0,
+    0.94,
+    0.86
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 9000.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0
+  },
+  {
+   "name": "Camera",
+   "position": [
+    0.0,
+    3.2,
+    6.5
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    -0.13,
+    0.0,
+    0.0,
+    0.9915
+   ],
+   "id": 2,
+   "kind": "Camera",
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": "follow_camera",
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "script_values": {
+    "follow_camera": {
+     "target": "Hero"
+    }
+   }
+  },
+  {
+   "name": "Floor",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    60.0,
+    1.0,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 3,
+   "kind": "Plane",
+   "color": [
+    0.32,
+    0.34,
+    0.36
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Static",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0
+  },
+  {
+   "name": "Line x -15",
+   "position": [
+    -30.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 4,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -15",
+   "position": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 5,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -14",
+   "position": [
+    -28.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 6,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -14",
+   "position": [
+    0.0,
+    0.0,
+    -28.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 7,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -13",
+   "position": [
+    -26.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 8,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -13",
+   "position": [
+    0.0,
+    0.0,
+    -26.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 9,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -12",
+   "position": [
+    -24.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 10,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -12",
+   "position": [
+    0.0,
+    0.0,
+    -24.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 11,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -11",
+   "position": [
+    -22.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 12,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -11",
+   "position": [
+    0.0,
+    0.0,
+    -22.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 13,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -10",
+   "position": [
+    -20.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 14,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -10",
+   "position": [
+    0.0,
+    0.0,
+    -20.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 15,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -9",
+   "position": [
+    -18.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 16,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -9",
+   "position": [
+    0.0,
+    0.0,
+    -18.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 17,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -8",
+   "position": [
+    -16.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 18,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -8",
+   "position": [
+    0.0,
+    0.0,
+    -16.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 19,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -7",
+   "position": [
+    -14.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 20,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -7",
+   "position": [
+    0.0,
+    0.0,
+    -14.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 21,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -6",
+   "position": [
+    -12.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 22,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -6",
+   "position": [
+    0.0,
+    0.0,
+    -12.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 23,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -5",
+   "position": [
+    -10.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 24,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -5",
+   "position": [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 25,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -4",
+   "position": [
+    -8.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 26,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -4",
+   "position": [
+    0.0,
+    0.0,
+    -8.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 27,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -3",
+   "position": [
+    -6.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 28,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -3",
+   "position": [
+    0.0,
+    0.0,
+    -6.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 29,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -2",
+   "position": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 30,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -2",
+   "position": [
+    0.0,
+    0.0,
+    -4.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 31,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x -1",
+   "position": [
+    -2.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 32,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z -1",
+   "position": [
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 33,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 0",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 34,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 0",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 35,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 1",
+   "position": [
+    2.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 36,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 1",
+   "position": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 37,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 2",
+   "position": [
+    4.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 38,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 2",
+   "position": [
+    0.0,
+    0.0,
+    4.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 39,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 3",
+   "position": [
+    6.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 40,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 3",
+   "position": [
+    0.0,
+    0.0,
+    6.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 41,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 4",
+   "position": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 42,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 4",
+   "position": [
+    0.0,
+    0.0,
+    8.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 43,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 5",
+   "position": [
+    10.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 44,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 5",
+   "position": [
+    0.0,
+    0.0,
+    10.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 45,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 6",
+   "position": [
+    12.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 46,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 6",
+   "position": [
+    0.0,
+    0.0,
+    12.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 47,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 7",
+   "position": [
+    14.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 48,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 7",
+   "position": [
+    0.0,
+    0.0,
+    14.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 49,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 8",
+   "position": [
+    16.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 50,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 8",
+   "position": [
+    0.0,
+    0.0,
+    16.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 51,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 9",
+   "position": [
+    18.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 52,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 9",
+   "position": [
+    0.0,
+    0.0,
+    18.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 53,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 10",
+   "position": [
+    20.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 54,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 10",
+   "position": [
+    0.0,
+    0.0,
+    20.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 55,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 11",
+   "position": [
+    22.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 56,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 11",
+   "position": [
+    0.0,
+    0.0,
+    22.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 57,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 12",
+   "position": [
+    24.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 58,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 12",
+   "position": [
+    0.0,
+    0.0,
+    24.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 59,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 13",
+   "position": [
+    26.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 60,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 13",
+   "position": [
+    0.0,
+    0.0,
+    26.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 61,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 14",
+   "position": [
+    28.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.02,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 62,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 14",
+   "position": [
+    0.0,
+    0.0,
+    28.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.02
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 63,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line x 15",
+   "position": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.05,
+    0.004,
+    60.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 64,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Line z 15",
+   "position": [
+    0.0,
+    0.0,
+    30.0
+   ],
+   "scale": [
+    60.0,
+    0.004,
+    0.05
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 65,
+   "kind": "Cube",
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "None",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Lines"
+  },
+  {
+   "name": "Block 1",
+   "position": [
+    -6.0,
+    0.5,
+    -6.0
+   ],
+   "scale": [
+    1.6,
+    1.0,
+    1.6
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 66,
+   "kind": "Cube",
+   "color": [
+    0.75,
+    0.42,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Static",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Blocks"
+  },
+  {
+   "name": "Block 2",
+   "position": [
+    7.0,
+    1.0,
+    -4.0
+   ],
+   "scale": [
+    1.6,
+    2.0,
+    1.6
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 67,
+   "kind": "Cube",
+   "color": [
+    0.75,
+    0.42,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Static",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Blocks"
+  },
+  {
+   "name": "Block 3",
+   "position": [
+    -8.0,
+    0.75,
+    5.0
+   ],
+   "scale": [
+    1.6,
+    1.5,
+    1.6
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 68,
+   "kind": "Cube",
+   "color": [
+    0.75,
+    0.42,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Static",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Blocks"
+  },
+  {
+   "name": "Block 4",
+   "position": [
+    5.0,
+    0.4,
+    8.0
+   ],
+   "scale": [
+    1.6,
+    0.8,
+    1.6
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "id": 69,
+   "kind": "Cube",
+   "color": [
+    0.75,
+    0.42,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Static",
+   "script": null,
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "folder": "Blocks"
+  },
+  {
+   "name": "Hero",
+   "position": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    0.0,
+    1.0,
+    0.0,
+    6.123233995736766e-17
+   ],
+   "id": 70,
+   "kind": {
+    "Model": "models/walker/walker.glb"
+   },
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Character",
+   "script": "motion",
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "script_values": {
+    "motion": {
+     "camera": "Camera"
+    }
+   },
+   "animation": {
+    "Clip": "Idle"
+   },
+   "pose": {
+    "moves": true,
+    "turns": true
+   }
+  },
+  {
+   "name": "Friend",
+   "position": [
+    -3.0,
+    0.02,
+    -2.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    0.0,
+    0.7071067811865476,
+    0.0,
+    0.7071067811865476
+   ],
+   "id": 71,
+   "kind": {
+    "Model": "models/walker/walker.glb"
+   },
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "intensity": 0.0,
+   "body": "Character",
+   "script": "motion",
+   "material": null,
+   "tiling": 1.0,
+   "emission": 0.0,
+   "script_values": {
+    "motion": {
+     "keys": false,
+     "follow": "Hero"
+    }
+   },
+   "animation": {
+    "Clip": "Idle"
+   },
+   "pose": {
+    "moves": true,
+    "turns": true
+   }
+  }
+ ]
+}
