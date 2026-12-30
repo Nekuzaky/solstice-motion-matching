@@ -84,9 +84,10 @@ the ground while it is down. Measured on Windows, at 60 pictures a second.
 The last column is the price: a body that takes real steps needs time to turn and to stop, so it does what the keys say
 later than one that slides. It is the average gap between the speed that the keys ask and the speed of the body.
 
-A choice takes 0.3 to 0.45 ms, ten times a second for each body, and the 1012 rows of the walker are read in 80 ms, spread
-over the first pictures. That was in a build of the engine made for tests, without its optimizations. With 30 bodies
-at once, the longest choice took 8 ms: spread your crowds, or give those that are far a longer `every_so`.
+A choice takes 0.3 to 0.5 ms, ten times a second for each body, and the 1012 rows of the walker are read in 80 ms, spread
+over the first pictures. That was in a build of the engine made for tests, without its optimizations, on a computer
+that was busy with other work: a few choices took longer, up to 19 ms. For a crowd, give a longer `every_so` to those
+that are far.
 
 ## What it cannot do
 
