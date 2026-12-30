@@ -49,8 +49,8 @@ because nobody knows what comes after them.
 Another script can lead it, which is how an enemy walks along a way of its own:
 
 ```rust
-call_on("Guard", "go", [1.5, 0.0]);   // 1.5 meters each second along x
-call_on("Guard", "go", [0.0, 0.0]);   // stop
+call_on("Guard", "lead", [1.5, 0.0]);   // 1.5 meters each second along x
+call_on("Guard", "lead", [0.0, 0.0]);   // stop
 ```
 
 ## How it works

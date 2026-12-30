@@ -16,8 +16,9 @@
 //@setting fade = 0.25 (0 to 1) Seconds that a new pose takes to replace the one before
 //@setting way_counts = 1.0 (0 to 5) How much the way to come counts
 //@setting look_counts = 1.0 (0 to 5) How much the turn to come counts
-//@setting feet_count = 0.8 (0 to 5) How much the feet count: more gives softer changes, and slower answers
+//@setting feet_count = 0.6 (0 to 5) How much the feet count: more gives softer changes, and slower answers
 //@setting speed_counts = 1.0 (0 to 5) How much the speed of the hips counts
+//@setting end_counts = 0.2 (0 to 5) How much it prefers an animation that goes round to one that ends
 //@setting help_turn = 60 (0 to 720) Degrees in a second that it may turn by itself, to end a turn that no animation has
 //@setting leave_out = "" Words of the names of animations that it must not take, with commas
 
@@ -30,7 +31,10 @@ fn start() {
     this.want_z = 0.0;
     this.changes = 0;
     this.chosen = 0;
-    learn();
+    this.next = 0.0;
+    this.asked_x = 0.0;
+    this.asked_z = 0.0;
+    this.learn();
 }
 
 // ---------------------------------------------------------------- what the animations hold
@@ -48,17 +52,20 @@ fn learn() {
         if kept { names.push(name); }
     }
     while bone_in(this.name, names[0], 0.0, "Left foot") == () { wait(0); }
+    this.ends = #{};
     let rows = [];
     let moments = [];
     let sums = [];
     let squares = [];
     for name in names {
         let long = animation_length(this.name, name);
+        let round = this.goes_round(name, long);
+        this.ends[name] = if round { 0.0 } else { 1.0 };
         // near the end of an animation that does not start again, nobody knows what comes next
-        let last = if goes_round(name, long) { long - 0.01 } else { long - ahead()[2] };
+        let last = if round { long - 0.01 } else { long - ahead()[2] };
         let time = 0.0;
         while time < last {
-            let row = row_of(name, time);
+            let row = this.row_of(name, time);
             if sums.is_empty() { for part in row { sums.push(0.0); squares.push(0.0); } }
             for (part, index) in row {
                 sums[index] += part;
@@ -72,7 +79,7 @@ fn learn() {
     }
     this.moments = moments;
     this.table = table_of(rows);
-    this.weights = weigh(sums, squares, rows.len());
+    this.weights = this.weigh(sums, squares, rows.len());
     this.ready = true;
 }
 
@@ -89,7 +96,8 @@ fn goes_round(name, long) {
     far < 0.05 + (a.z.abs() + b.z.abs()) * 0.1 && (a.turn - b.turn).abs() < 8.0
 }
 
-// A moment of an animation in numbers: the way to come, the turn to come, both feet, and the speed of the hips.
+// A moment of an animation in numbers: the way to come, the turn to come, both feet, the speed of the hips, and
+// whether the animation ends.
 fn row_of(name, time) {
     let row = [];
     let turns = [];
@@ -101,7 +109,7 @@ fn row_of(name, time) {
         turns.push(sin(turn));
         turns.push(cos(turn));
     }
-    row + turns + feet_of(name, time)
+    row + turns + this.feet_of(name, time) + [this.ends[name]]
 }
 
 fn feet_of(name, time) {
@@ -134,13 +142,14 @@ fn weigh(sums, squares, count) {
         let weight = if spread > 0.000001 { family[2] * family[2] / spread } else { 0.0 };
         for index in family[0]..family[1] { weights.push(weight); }
     }
+    weights.push(this.end_counts * this.end_counts);
     weights
 }
 
 // ---------------------------------------------------------------- what is asked of it
 
-// Another script can lead it: call_on("Guard", "go", [1.5, 0]) asks for 1.5 meters each second along x.
-fn go(x, z) {
+// Another script can lead it: call_on("Guard", "lead", [1.5, 0]) asks for 1.5 meters each second along x.
+fn lead(x, z) {
     this.keys = false;
     this.follow = "";
     this.want_x = x;
@@ -180,21 +189,27 @@ fn read_wish() {
 }
 
 fn update(dt) {
-    read_wish();
+    this.read_wish();
     if !this.ready { return; }
     let speed = (this.want_x * this.want_x + this.want_z * this.want_z).sqrt();
     let turn = if speed > 0.1 { delta_angle(this.ry, atan(this.want_x, this.want_z).to_degrees()) } else { 0.0 };
-    // a small turn only: the animations do the big ones
-    if turn.abs() < 50.0 && speed > 0.1 {
-        this.ry += turn * min(1.0, this.help_turn * dt / max(turn.abs(), 15.0));
-    }
-    let new = (this.want_x - this.asked_x).abs() + (this.want_z - this.asked_z).abs() > 0.8;
+    if speed > 0.1 { this.end_the_turn(turn, dt); }
+    let other = (this.want_x - this.asked_x).abs() + (this.want_z - this.asked_z).abs() > 0.8;
     this.next -= dt;
-    if this.next > 0.0 && !new { return; }
+    if this.next > 0.0 && !other { return; }
     this.next = this.every_so;
     this.asked_x = this.want_x;
     this.asked_z = this.want_z;
-    choose(turn.to_radians());
+    this.choose(turn.to_radians());
+}
+
+// The part of a small turn that the animation is not about to do by itself.
+fn end_the_turn(turn, dt) {
+    let coming = moved_in(this.name, animation_playing(this.name), animation_time(this.name), animation_time(this.name) + 0.5);
+    let rest = if coming == () { turn } else { turn - coming.turn };
+    if turn.abs() < 50.0 && rest.abs() < 50.0 {
+        this.ry += rest * min(1.0, this.help_turn * dt / max(rest.abs(), 15.0));
+    }
 }
 
 // ---------------------------------------------------------------- the choice
@@ -202,8 +217,8 @@ fn update(dt) {
 fn choose(turn) {
     let name = animation_playing(this.name);
     let time = animation_time(this.name);
-    let own = if name == "" { () } else { row_of(name, time) };
-    let wanted = wish(own, turn);
+    let own = if name == "" { () } else { this.row_of(name, time) };
+    let wanted = this.wish(own, turn);
     let best = nearest(this.table, wanted, this.weights);
     this.chosen += 1;
     if best < 0 { return; }
@@ -211,9 +226,9 @@ fn choose(turn) {
     if own != () {
         // the same moment, or nearly: it goes on
         if moment[0] == name && (moment[1] - time).abs() < 0.15 { return; }
-        let there = gap(own, wanted);
-        let new = gap(row_of(moment[0], moment[1]), wanted);
-        if new > there * 0.85 - 0.02 { return; }
+        let there = this.gap(own, wanted);
+        let better = this.gap(this.row_of(moment[0], moment[1]), wanted);
+        if better > there * 0.85 - 0.02 { return; }
     }
     this.changes += 1;
     play_from(this.name, moment[0], moment[1], this.fade);
@@ -230,7 +245,7 @@ fn gap(row, wanted) {
 
 // The row that it would like: its speed and its look go to what is asked, a little later each, from what they are.
 fn wish(own, turn) {
-    let feet = if own == () { feet_of(this.moments[0][0], 0.0) } else { own.extract(12) };
+    let feet = if own == () { this.feet_of(this.moments[0][0], 0.0) } else { own.extract(12, 14) };
     let angle = this.ry.to_radians();
     // what is asked, seen from it: x to its left, z ahead of it
     let x = this.want_x * cos(angle) - this.want_z * sin(angle);
@@ -245,5 +260,5 @@ fn wish(own, turn) {
         turns.push(sin(turn * (1.0 - left)));
         turns.push(cos(turn * (1.0 - left)));
     }
-    row + turns + feet
+    row + turns + feet + [0.0]
 }

@@ -400,8 +400,16 @@ def animations():
             yield clip(
                 f"Run start {name} {degrees}", long + 1.5, ramp((late, 0.0), (long + 0.6, RUN)), corner(0.06, 0.06 + long * 0.9, degrees), begins=0.08, first=side
             )
-        yield clip(f"Walk about {name}", 2.3, ramp((0.1, WALK), (0.6, 0.15), (0.85, 0.15), (1.4, WALK)), corner(0.3, 1.15, 180), first=side)
-        yield clip(f"Run about {name}", 2.6, ramp((0.05, RUN), (0.65, 0.3), (0.85, 0.3), (1.65, RUN)), corner(0.4, 1.15, 180), first=side)
+        for foot, first in (("left", 1), ("right", -1)):
+            which = f"{name}, {foot} foot"
+            yield clip(f"Walk about {which}", 2.3, ramp((0.1, WALK), (0.6, 0.15), (0.85, 0.15), (1.4, WALK)), corner(0.3, 1.15, 180), first=first)
+            yield clip(f"Run about {which}", 2.6, ramp((0.05, RUN), (0.65, 0.3), (0.85, 0.3), (1.65, RUN)), corner(0.4, 1.15, 180), first=first)
+            for degrees, long, slow in ((45, 0.3, 1.35), (90, 0.45, 1.05), (135, 0.6, 0.7)):
+                speed = ramp((0.0, WALK), (0.1 + long / 2, slow), (0.2 + long, WALK))
+                yield clip(f"Walk corner {degrees} {which}", long + 1.1, speed, corner(0.08, 0.08 + long, degrees), first=first)
+            for degrees, long, slow in ((45, 0.3, 3.1), (90, 0.5, 2.1)):
+                speed = ramp((0.0, RUN), (0.1 + long / 2, slow), (0.35 + long, RUN))
+                yield clip(f"Run corner {degrees} {which}", long + 1.2, speed, corner(0.08, 0.08 + long, degrees), first=first)
         yield clip(f"Walk to run, {name} foot", 1.6, ramp((0.05, WALK), (0.7, RUN)), first=side)
         yield clip(f"Run to walk, {name} foot", 1.7, ramp((0.05, RUN), (0.75, WALK)), first=side)
 
