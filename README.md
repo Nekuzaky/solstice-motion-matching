@@ -28,8 +28,8 @@ The model needs:
 
 - feet that the engine knows: bones called `LeftFoot` and `RightFoot`, `foot_l` and `foot_r`, `mixamorig:LeftFoot`…
 - animations that **really go somewhere**: the hips move ahead in the file. Animations that walk in place do not work.
-- as many situations as you can: stand, walk, run, and for each one starts, stops, bends to both sides, turns in
-  place and half turns. What no animation shows cannot be done well: the body takes the nearest thing that it has.
+- as many situations as you can: stand, walk, run, and for each one starts, stops, bends, corners and half turns, to
+  both sides and on both feet. What no animation shows cannot be done well: the body takes the nearest thing that it has.
 
 Nothing has to be named or cut in a special way. An animation whose last pose is its first one, and that does the same
 thing from one end to the other, is taken as one that starts again. The last 0.7 seconds of the others are not taken,
@@ -61,8 +61,8 @@ call_on("Guard", "lead", [0.0, 0.0]);   // stop
 
 When the game starts, the script reads the animations fifteen times for each second of them, without playing them
 (`bone_in`, `moved_in`). Each of these moments becomes a row of 27 numbers: where the body will be and look in 0.2, 0.4
-and 0.7 seconds, where both feet are and how fast they go, the speed of the hips, and whether the animation ends. The rows go in a table
-(`table_of`).
+and 0.7 seconds, where both feet are and how fast they go, the speed of the hips, and whether the animation ends. The
+rows go in a table (`table_of`).
 
 Then, ten times a second and each time that the wish changes, it writes the row that it would like, asks for the
 nearest one (`nearest`), and plays the animation from this moment (`play_from`) if it is clearly better than going on.
@@ -104,7 +104,7 @@ at once, the longest choice took 8 ms: spread your crowds, or give those that ar
 
 ## The model of the demo
 
-`models/walker/walker.glb` is written by `source/make_walker.py`, with Python alone: a body of simple shapes and 35
+`models/walker/walker.glb` is written by `source/make_walker.py`, with Python alone: a body of simple shapes and 59
 animations. Nothing in it is recorded or comes from someone else. Change the speeds or the turns at the top of
 `animations()` and run it again. `source/make_demo.py` writes the scene.
 
