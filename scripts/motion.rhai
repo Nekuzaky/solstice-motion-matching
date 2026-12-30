@@ -27,6 +27,7 @@ fn ahead() { [0.2, 0.4, 0.7] }
 
 fn start() {
     this.ready = false;
+    this.table = ();
     this.want_x = 0.0;
     this.want_z = 0.0;
     this.changes = 0;
@@ -52,11 +53,41 @@ fn learn() {
         if kept { names.push(name); }
     }
     while bone_in(this.name, names[0], 0.0, "Left foot") == () { wait(0); }
+    if !this.took_from_another(names) { this.read(names); }
+    this.weights = this.weigh(this.sums, this.squares, this.moments.len());
+    this.ready = true;
+}
+
+// Bodies that are the same share what the first one reads: a crowd reads its animations once.
+fn took_from_another(names) {
+    let foot = bone_in(this.name, names[0], 0.0, "Left foot");
+    let key = "motion of";
+    for name in names { key += " " + name; }
+    key += " " + (foot.x * 1000.0).round() + " " + (foot.y * 1000.0).round() + " " + (foot.z * 1000.0).round();
+    let first = get_var(key);
+    if type_of(first) != "string" || first == this.name || !exists(first) || value_of(first, "motion_key") != key {
+        this.motion_key = key;
+        set_var(key, this.name);
+        return false;
+    }
+    while exists(first) && value_of(first, "table") == () { wait(0); }
+    if !exists(first) { return false; }
+    this.ends = value_of(first, "ends");
+    this.moments = value_of(first, "moments");
+    this.sums = value_of(first, "sums");
+    this.squares = value_of(first, "squares");
+    this.table = value_of(first, "table");
+    true
+}
+
+fn read(names) {
     this.ends = #{};
     let rows = [];
     let moments = [];
     let sums = [];
     let squares = [];
+    let most = 0.0;
+    let read = 0;
     for name in names {
         let long = animation_length(this.name, name);
         let round = this.goes_round(name, long);
@@ -71,16 +102,22 @@ fn learn() {
                 sums[index] += part;
                 squares[index] += part * part;
             }
+            most = max(most, row[4].abs() + row[5].abs());
             rows.push(row);
             moments.push([name, time]);
             time += 0.0667;
         }
-        wait(0);
+        // a little at each picture: the game does not stop while it reads
+        if rows.len() > read + 40 { read = rows.len(); wait(0); }
+    }
+    if most < 0.3 {
+        throw "no animation of " + this.name + " goes anywhere. It needs animations whose hips move ahead in the file, "
+            + "with \"Goes with its animation\" and \"Turns with its animation\" ticked in Details";
     }
     this.moments = moments;
+    this.sums = sums;
+    this.squares = squares;
     this.table = table_of(rows);
-    this.weights = this.weigh(sums, squares, rows.len());
-    this.ready = true;
 }
 
 // Its last pose is its first one, and it does the same thing from one end to the other.
