@@ -9,10 +9,10 @@ version 0.4.1.
 
 ## Install it
 
-**File > Packages…**, paste the address of this repository, then **Add**. From a terminal:
+**File > Packages…** (or Ctrl+9), paste this address, then **Add**:
 
 ```text
-solstice-editor --add-package <project> <address of this repository>#v1.0.0
+https://github.com/Nekuzaky/solstice-motion-matching.git#v1.0.0
 ```
 
 Then open the scene `motion-matching/Walk around` and play. Arrows or WASD walk, Shift runs, and a second body
